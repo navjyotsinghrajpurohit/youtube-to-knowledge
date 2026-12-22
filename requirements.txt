@@ -1,0 +1,7 @@
+python-dotenv
+youtube-transcript-api>=1.0
+google-genai
+pydantic
+google-api-python-client
+google-auth
+google-auth-oauthlib
